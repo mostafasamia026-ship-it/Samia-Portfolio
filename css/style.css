@@ -55,12 +55,12 @@
   top: 200px;
   color: white;
   font-weight: bold;
-  font-size: 50px;
+  font-size: 45px;
   font-family: 'Times New Roman', Times, serif;
 }
 #banner .h3{
   position: absolute;
-  top: 280px;
+  top: 300px;
   color: white;
   word-spacing: 10px;
   letter-spacing: 5px;
@@ -97,6 +97,7 @@
     font-size: 28px;
     font-weight: bold;
     margin-bottom: 40px;
+    padding-top: 30px;
 }
 
 .about-img img {
